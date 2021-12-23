@@ -1,6 +1,6 @@
 Welcome to the Project-practical-resubmission wiki!
 
-Introduction
+**Introduction**
 This is our agile project .The four members of our group helped and learned from each other and finished the project together.
 1.Harry(kesai Ji)
 
@@ -10,7 +10,7 @@ This is our agile project .The four members of our group helped and learned from
 
 4.Mile(ming Chen)
 
-Meeting reports
+**Meeting reports**
 
 * [iteration 1](https://github.com/terix66/Project-practical-resubmission/blob/main/Group%20Meeting%20Report%20Iteration%201(1).docx)
 * [iteration 2](https://github.com/terix66/Project-practical-resubmission/blob/main/Group%20Meeting%20Report%20Iteration%202(1).docx)
