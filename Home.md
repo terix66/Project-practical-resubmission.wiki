@@ -24,3 +24,9 @@ iteration 3
 | stretch |Developer|The code needed to complete the project based on what the editor has written. Basic programming skills  and text understanding are required.|L|H
 |Mile|Checker|Check finished code and text against project requirements. Basic programming skills and reading comprehension are required.|H|H
 |Harry|Manager|Study project requirements and guide other members to complete the project. Good reading comprehension and organizational skills are required.|H|H
+
+
+**personas**
+[The personas 1](https://github.com/terix66/Project-practical-resubmission/blob/main/5e038a445392346aa949563389a29cd.jpg)
+[The personas 2](https://github.com/terix66/Project-practical-resubmission/blob/main/8dd5f6a51832ba12e13240bf30f826c.jpg)
+[The personas 3](https://github.com/terix66/Project-practical-resubmission/blob/main/fb0efcefe7450a8f95e7f1903ed0ccf.jpg)
