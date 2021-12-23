@@ -58,4 +58,4 @@ This is our agile project .The four members of our group helped and learned from
 
 **User Acceptance Test Results**
 
-[User Acceptance Test Results}(https://github.com/terix66/Project-practical-resubmission/blob/main/User%20Acceptance%20Tests(1).xlsx)
+[User Acceptance Test Results](https://github.com/terix66/Project-practical-resubmission/blob/main/User%20Acceptance%20Tests(1).xlsx)
