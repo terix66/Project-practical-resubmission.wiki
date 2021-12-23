@@ -46,3 +46,9 @@ This is our agile project .The four members of our group helped and learned from
 **Risk Register**
 
 [Risk Register](https://github.com/terix66/Project-practical-resubmission/blob/main/Risk%20Register.docx)
+
+
+
+
+**Resource Requirement List**
+[Resource Requirement List](https://github.com/terix66/Project-practical-resubmission/blob/main/Resource%20Requirement%20List(1).docx)
