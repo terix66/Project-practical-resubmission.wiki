@@ -1,5 +1,5 @@
-* [Iteration 1 (https://github.com/terix66/Project-practical-resubmission/blob/main/Group%20Meeting%20Report%20Iteration%201(1).docx)
-* [Iteration 2(https://github.com/terix66/Project-practical-resubmission/blob/main/Group%20Meeting%20Report%20Iteration%202(1).docx)
+* [Iteration 1](https://github.com/terix66/Project-practical-resubmission/blob/main/Group%20Meeting%20Report%20Iteration%201(1).docx)
+* [Iteration 2](https://github.com/terix66/Project-practical-resubmission/blob/main/Group%20Meeting%20Report%20Iteration%202(1).docx)
 
 
 |Name        |Role                       |   Requirements|Power| Interest    
