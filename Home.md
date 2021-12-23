@@ -18,6 +18,8 @@ This is our agile project .The four members of our group helped and learned from
 * [iteration 3](https://github.com/terix66/Project-practical-resubmission/blob/main/interation3.docx)
 
 
+
+
 **personas**
 [The personas 1](https://github.com/terix66/Project-practical-resubmission/blob/main/5e038a445392346aa949563389a29cd.jpg)
 [The personas 2](https://github.com/terix66/Project-practical-resubmission/blob/main/8dd5f6a51832ba12e13240bf30f826c.jpg)
@@ -31,3 +33,10 @@ This is our agile project .The four members of our group helped and learned from
 | stretch |Developer|The code needed to complete the project based on what the editor has written. Basic programming skills  and text understanding are required.|L|H
 |Mile|Checker|Check finished code and text against project requirements. Basic programming skills and reading comprehension are required.|H|H
 |Harry|Manager|Study project requirements and guide other members to complete the project. Good reading comprehension and organizational skills are required.|H|H
+
+
+
+
+**Gantt Chart**
+
+[Gantt Chart](https://github.com/terix66/Project-practical-resubmission/blob/main/Agile%20Gantt%20chart(1)(1)(1).xlsx)
