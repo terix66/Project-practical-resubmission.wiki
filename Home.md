@@ -14,7 +14,9 @@ Meeting reports
 
 * [iteration 1](https://github.com/terix66/Project-practical-resubmission/blob/main/Group%20Meeting%20Report%20Iteration%201(1).docx)
 * [iteration 2](https://github.com/terix66/Project-practical-resubmission/blob/main/Group%20Meeting%20Report%20Iteration%202(1).docx)
+
 iteration 3
+
 |Name        |Role                       |   Requirements|Power| Interest    
 |-----------|------------------|-----------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|-------------
 |Jack|   Content editor   |Fill in the project content as requested by the manager. Good knowledge capacity and good text organization ability are required|L|H
