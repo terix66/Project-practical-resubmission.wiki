@@ -1,0 +1,1 @@
+* [Resource requirement list](https://github.com/terix66/Project-practical-resubmission/blob/main/Resource%20Requirement%20List(1).docx)
