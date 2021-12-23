@@ -40,3 +40,9 @@ This is our agile project .The four members of our group helped and learned from
 **Gantt Chart**
 
 [Gantt Chart](https://github.com/terix66/Project-practical-resubmission/blob/main/Agile%20Gantt%20chart(1)(1)(1).xlsx)
+
+
+
+**Risk Register**
+
+[Risk Register](https://github.com/terix66/Project-practical-resubmission/blob/main/Risk%20Register.docx)
